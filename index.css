@@ -145,7 +145,7 @@ nav a:hover::after {
 #hero-msg h1,
 #hero-msg h2,
 #hero-msg h4 {
-  color: var(--secondary-color);
+  color: var(--color-1);
   text-align: center;
 }
 
@@ -231,7 +231,7 @@ th img {
 }
 
 th img {
-  max-width: 287px;
+  max-width: 342px;
 }
 
 td {
