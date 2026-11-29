@@ -1,39 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="index.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apparel Construction</title>
+    <title>Lily Design | Apparel Construction</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
     <div id="content">
+
         <header id="header-top">
             <a id="logo_link" href="index.html">
-                <img class="logo" src="images/IMG_0595.jpeg" alt="Home Page Logo">
+                <img
+                    class="logo"
+                    src="images/logo_lily_2.png"
+                    alt="Lily Design logo"
+                >
             </a>
-            <nav>
+
+            <nav aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="about_me.html">About Me</a>
                 <a href="contact_me.html">Contact Me</a>
             </nav>
         </header>
-        <div id="hero">
-            <section id="hero-msg">
-                <h1 class="home-title">Apparel Construction</h1>
-                <h2>This is a professional Apparel Construction portfolio for Lily Dresen</h2>
-            </section>
-        </div>
+
         <main>
-            <section class="about-me">
-                <h2>Apparel Construction</h2>
-                <p>Here are some of my apparel construction projects:</p>
-                <p>Images and other descriptions will go here. The format may also change.</p>
+            <section id="hero">
+                <div id="hero-msg">
+                    <h1>Apparel Construction</h1>
+
+                    <h2>
+                        A collection of Lily's apparel construction,
+                        garment-making, and fashion design projects.
+                    </h2>
+                </div>
+            </section>
+
+            <section class="apparel-page">
+                <div class="portfolio-intro">
+                    <h2>Selected Apparel Projects</h2>
+
+                    <p>
+                        This page will showcase Lilys apparall
+                         construction portfolio
+                    </p>
+                </div>
+
+                <div class="apparel-grid">
+
+                    <article class="garment-card garment-card--feature">
+                        <div class="garment-card__media">
+                            <!-- Replace this image slot !!!! -->
+                            <div
+                                class="image-slot"
+                                role="img"
+                                aria-label="Placeholder for a featured apparel project image"
+                            >
+                                <strong>Featured Project</strong>
+                                <small>large finished-garment image.</small>
+                            </div>
+                        </div>
+
+                        <div class="garment-card__body">
+                            <p class="eyebrow">Featured project</p>
+
+                            <h2>Project Name</h2>
+
+                            <p>
+                                short description of the garment, the
+                                design inspiration, and what makes this project
+                                special.
+                            </p>
+
+                            <dl class="project-details">
+                                <div>
+                                    <dt>Project type</dt>
+                                    <dd>garment type</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Materials</dt>
+                                    <dd>fabrics and materials</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Techniques</dt>
+                                    <dd>construction techniques</dd>
+                                </div>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="garment-card">
+                        <div class="garment-card__media">
+                            <div
+                                class="image-slot"
+                                role="img"
+                                aria-label="Placeholder for an apparel project image"
+                            >
+                                <strong>Project Two</strong>
+                                <small>project image</small>
+                            </div>
+                        </div>
+
+                        <div class="garment-card__body">
+                            <h3>Project Name</h3>
+
+                            <p>
+                                brief description of this apparel
+                                construction project.
+                            </p>
+
+                            <p class="project-card__meta">
+                                Garment type · Year
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="garment-card">
+                        <div class="garment-card__media">
+                            <div
+                                class="image-slot"
+                                role="img"
+                                aria-label="Placeholder for an apparel project image"
+                            >
+                                <strong>Project Three</strong>
+                                <small>project image</small>
+                            </div>
+                        </div>
+
+                        <div class="garment-card__body">
+                            <h3>Project Name</h3>
+
+                            <p>
+                                brief description of apparel
+                                construction project.
+                            </p>
+
+                            <p class="project-card__meta">
+                                Garment type · Year
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <section class="process-section">
+                    <h2>Construction Focus</h2>
+
+                    <div class="process-grid">
+                        <article class="process-card">
+                            <h3>Design</h3>
+                            <p>
+                                information about sketches, inspiration,
+                                and planning.
+                            </p>
+                        </article>
+
+                        <article class="process-card">
+                            <h3>Construction</h3>
+                            <p>
+                                information about sewing, pattern work,
+                                and garment construction.
+                            </p>
+                        </article>
+
+                        <article class="process-card">
+                            <h3>Finished Work</h3>
+                            <p>
+                                information about the final garment and
+                                what was learned.
+                            </p>
+                        </article>
+                    </div>
+                </section>
             </section>
         </main>
+
         <footer>
-        <p>Lily Design &copy; 2026 - Lily Dresen</p>
+            <p>Lily Design © 2026 – Lily Dresen</p>
         </footer>
+
     </div>
 </body>
 </html>

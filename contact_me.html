@@ -1,44 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="index.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
+    <title>Lily Design | Contact Me</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
     <div id="content">
+
         <header id="header-top">
             <a id="logo_link" href="index.html">
-                <img class="logo" src="images/IMG_0595.jpeg" alt="Home Page Logo">
+                <img
+                    class="logo"
+                    src="images/logo_lily_2.png"
+                    alt="Lily Design logo"
+                >
             </a>
-            <nav>
+
+            <nav aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="about_me.html">About Me</a>
                 <a href="contact_me.html">Contact Me</a>
             </nav>
         </header>
-        <div id="hero">
-            <section id="hero-msg">
-                <h1 class="home-title">Contact Me</h1>
-                <h2>Feel free to reach out to me!</h2>
-            </section>
-        </div>
+
         <main>
-            <section class="about-me">
-                <h2>Contact Information</h2>
-                <p>Email: <a href="mailto:lily.dresen@example.com">lily.dresen@example.com</a></p>
-                <p>Phone: (123) 456-7890</p>
-                <p>LinkedIn: <a href="https://www.linkedin.com/in/lilydresen" target="_blank">linkedin.com/in/lilydresen</a></p>
-                <p>Instagram: <a href="https://www.instagram.com/lilydresen" target="_blank">@lilydresen</a></p>
-                <p>Twitter: <a href="https://twitter.com/lilydresen" target="_blank">@lilydresen</a></p>
-                <p>Facebook: <a href="https://www.facebook.com/lilydresen" target="_blank">facebook.com/lilydresen</a></p>
-                <p>Feel free to reach out to me if you have any questions or would like to collaborate!</p>
+            <section id="hero">
+                <div id="hero-msg">
+                    <h1>Let's Work Together</h1>
+
+                    <h2>
+                        Have a project, question, or collaboration idea?
+                    </h2>
+                </div>
+            </section>
+
+            <section class="contact-content">
+                <div class="contact-layout">
+
+                    <article class="contact-card">
+                        <p class="eyebrow">Get in touch</p>
+
+                        <h2>Contact Lily</h2>
+
+                        <p>
+                            Feel free to reach out to me using
+                            any of the following methods.
+                        </p>
+
+                        <ul class="contact-methods">
+                            <li class="contact-method">
+                                <!-- email link if I knew how to do that -->
+                                <strong>Email</strong>
+                                <a>
+                                    tinytootlebug05@gmail.com
+                                </a>
+                            </li>
+
+                            <li class="contact-method">
+                                <strong>Behance</strong>
+                                <a
+                                    href="https://www.behance.net/lilymitchell16"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    My Behance profile
+                                </a>
+                            </li>
+
+                            <li class="contact-method">
+                                <strong>Linkedin</strong>
+                                <a 
+                                    href="https://www.linkedin.com/in/lily-mitchell-70403132a/" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                >
+                                    My Linkedin profile
+                                </a>
+                            </li>
+
+                            <li class="contact-method">
+                                <strong>Instagram</strong>
+                                <a 
+                                    href="https://www.instagram.com/lily_designing_/" 
+                                    target="_blank" 
+                                    rel="noopener noreferrer"
+                                >
+                                    My Instagram profile
+                                </a>
+                            </li>
+
+                            <li class="contact-method">
+                                <strong>Location</strong>
+                                <a
+                                    href="https://www.google.com/maps/place/Rexburg,+ID/@43.828265,-111.792912,12834m/data=!3m2!1e3!4b1!4m6!3m5!1s0x53540a4b807a98b1:0x4a49d8d1d2181c73!8m2!3d43.8231096!4d-111.7924237!16zL20vMHMyYnE?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    In the Rexburg Idaho area
+                                </a>
+                            </li>
+
+                        </ul>
+                    </article>
+
+                    <article class="contact-card">
+                        <p class="eyebrow">Send a message</p>
+
+                        <h2>Let's Connect</h2>
+
+                        <!-- Connect this form to a form service before publishing. -->
+                        <form class="contact-form" action="#" method="post">
+
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input
+                                    id="name"
+                                    name="name"
+                                    type="text"
+                                    placeholder="Your name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    placeholder="you@example.com"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input
+                                    id="subject"
+                                    name="subject"
+                                    type="text"
+                                    placeholder="What would you like to discuss?"
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Write your message here..."
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <!-- type="submit" in button-->
+                            <button>
+                                Send Message
+                            </button>
+
+                            <p class="form-note">
+                                This form cannot be submited yet, feature will be added later.
+                            </p>
+
+                        </form>
+                    </article>
+
+                </div>
             </section>
         </main>
+
         <footer>
-        <p>Lily Design &copy; 2026 - Lily Dresen</p>
+            <p>Lily Design © 2026 – Lily Dresen</p>
         </footer>
+
     </div>
 </body>
 </html>

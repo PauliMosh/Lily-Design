@@ -1,85 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="index.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
+    <title>Lily Design | Home</title>
+    <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
     <div id="content">
+
         <header id="header-top">
             <a id="logo_link" href="index.html">
-                <img class="logo" src="images/logo_lily_2.png" alt="Home Page Logo">
+                <img
+                    class="logo"
+                    src="images/lily-logo-e3c5ba.png"
+                    alt="Lily Design logo"
+                >
             </a>
-            <nav>
+
+            <nav aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="about_me.html">About Me</a>
                 <a href="contact_me.html">Contact Me</a>
             </nav>
         </header>
-        <div id="hero">
-            <section id="hero-msg">
-                <h1 class="home-title">Welcome to Lily Design</h1>
-                <h2>This is a professional Graphic, and Appareal Design portfolio for Lily Dresen</h2>
-                <p>
-                    Keep in mind all you see is up to change, The portfolios and such will gain more content once my wife 
-                    has what she wants to share and I will add that content and change the format accordingly. But generally 
-                    this is what it will be like.
-                </p>
-            </section>
-        </div>
+
         <main>
+            <section id="hero">
+                <div id="hero-msg">
+                    <h1 class="home-title">Welcome to Lily Design</h1>
 
-            <a class="website-card" href="graphic_design.html">
-                <table>
-                    <tr>
-                        <th>
-                            <img src="images/Buisness Card/Screenshot 2026-10-31 000926.png" alt="Graphic Design">
-                        </th>
-                    </tr>
-                    <tr>
-                        <td class="web-title">Graphic Design</td>
-                    </tr>
-                    <tr>
-                        <td>Professional graphic design portfolio</td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <details>
-                                <summary>Take a look!</summary>
-                            </details>
-                        </td>
-                    </tr>
-                </table>
-            </a>
+                    <h2>
+                        This is a professional graphic and apparel design
+                        portfolio for Lily Dresen.
+                    </h2>
 
-            <a class="website-card" href="apparel_construction.html">
-                <table>
-                    <tr>
-                        <th>
-                            <img src="images/" alt="Apparel Construction">
-                        </th>
-                    </tr>
-                    <tr>
-                        <td class="web-title">Apparel Construction</td>
-                    </tr>
-                    <tr>
-                        <td>Professional apparel construction portfolio</td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <details>
-                                <summary>Take a look!</summary>
-                            </details>
-                        </td>
-                    </tr>
-                </table>
-            </a>
+                    <p>
+                        Explore Lily's graphic design and apparel construction
+                        work. This portfolio will continue to grow as new
+                        projects are added.
+                    </p>
+                </div>
+            </section>
 
+            <section class="home-portfolios" aria-labelledby="portfolio-heading">
+                <h2 id="portfolio-heading" class="section-title">
+                    Explore the portfolio
+                </h2>
+
+                <div class="website-grid">
+
+                    <a class="website-card" href="graphic_design.html">
+                        <div class="card-media">
+                            <img
+                                src="images/Buisness Card/graphic-logo-e3c5ba.png"
+                                alt="Business card design project"
+                            >
+                        </div>
+
+                        <div class="card-content">
+                            <h2>Graphic Design</h2>
+
+                            <p>
+                                Branding, visual design, print work, and other
+                                graphic design projects.
+                            </p>
+
+                            <span class="card-link">
+                                View graphic design
+                            </span>
+                        </div>
+                    </a>
+
+                    <a class="website-card" href="apparel_construction.html">
+                        <!-- REPLACE WITH IMAGE LATER!!! -->
+                        <div class="card-media card-media--placeholder">
+                            Apparel<br>
+                            Construction
+                        </div>
+
+                        <div class="card-content">
+                            <h2>Apparel Construction</h2>
+
+                            <p>
+                                Garment construction, fashion design, and
+                                apparel projects.
+                            </p>
+
+                            <span class="card-link">
+                                View apparel work
+                            </span>
+                        </div>
+                    </a>
+
+                </div>
+            </section>
         </main>
+
         <footer>
-        <p>Lily Design &copy; 2026 - Lily Dresen</p>
+            <p>Lily Design © 2026 – Lily Dresen</p>
         </footer>
+
     </div>
+</body>
 </html>
