@@ -54,7 +54,7 @@
                             <li class="contact-method">
                                 <!-- email link if I knew how to do that -->
                                 <strong>Email</strong>
-                                <a>
+                                <a href="mailto:tinytootlebug05@gmail.com">
                                     tinytootlebug05@gmail.com
                                 </a>
                             </li>
@@ -112,7 +112,7 @@
                         <h2>Let's Connect</h2>
 
                         <!-- Connect this form to a form service before publishing. -->
-                        <form class="contact-form" action="#" method="post">
+                        <form class="contact-form">
 
                             <div class="form-group">
                                 <label for="name">Name</label>
@@ -138,12 +138,17 @@
 
                             <div class="form-group">
                                 <label for="subject">Subject</label>
-                                <input
-                                    id="subject"
-                                    name="subject"
-                                    type="text"
-                                    placeholder="What would you like to discuss?"
-                                >
+
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>
+                                        Choose a subject
+                                    </option>
+                                    <option value="Project Inquiry">Project Inquiry</option>
+                                    <option value="Collaboration">Collaboration</option>
+                                    <option value="Graphic Design">Graphic Design</option>
+                                    <option value="Apparel Construction">Apparel Construction</option>
+                                    <option value="General Question">General Question</option>
+                                </select>
                             </div>
 
                             <div class="form-group">
@@ -156,16 +161,20 @@
                                 ></textarea>
                             </div>
 
-                            <!-- type="submit" in button-->
-                            <button>
+                            <button type="submit" class="btn">
                                 Send Message
                             </button>
 
                             <p class="form-note">
-                                This form cannot be submited yet, feature will be added later.
+                                Gmail will open in a new tab.
+                                <a id="fallbackEmailLink" href="mailto:tinytootlebug05@gmail.com">
+                                    <u>Use another email app</u>
+                                </a>
+                                if needed.
                             </p>
 
                         </form>
+
                     </article>
 
                 </div>
@@ -177,5 +186,46 @@
         </footer>
 
     </div>
+
+    <script>
+        const recipient = "tinytootlebug05@gmail.com";
+        const contactForm = document.querySelector(".contact-form");
+        const fallbackEmailLink = document.getElementById("fallbackEmailLink");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const subject =
+                document.getElementById("subject").value.trim() ||
+                "Website Contact";
+            const message = document.getElementById("message").value.trim();
+
+            const body =
+                `${message}\n\n` +
+                `Name: ${name}\n` +
+                `Email: ${email}`;
+
+            const encodedSubject = encodeURIComponent(subject);
+            const encodedBody = encodeURIComponent(body);
+
+            const mailtoUrl =
+                `mailto:${recipient}` +
+                `?subject=${encodedSubject}` +
+                `&body=${encodedBody}`;
+
+            const gmailUrl =
+                `https://mail.google.com/mail/?view=cm&fs=1` +
+                `&to=${encodeURIComponent(recipient)}` +
+                `&su=${encodedSubject}` +
+                `&body=${encodedBody}`;
+
+            fallbackEmailLink.href = mailtoUrl;
+
+            // Open Gmail in a new tab
+            window.open(gmailUrl, "_blank");
+        });
+    </script>
 </body>
 </html>
