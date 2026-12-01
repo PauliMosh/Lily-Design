@@ -166,11 +166,7 @@
                             </button>
 
                             <p class="form-note">
-                                Gmail will open in a new tab.
-                                <a id="fallbackEmailLink" href="lilymitchelldesigning@gmail.com">
-                                    <u>Use another email app</u>
-                                </a>
-                                if needed.
+                                Your default email service will open in a new tab.
                             </p>
 
                         </form>
@@ -214,17 +210,9 @@
                 `mailto:${recipient}` +
                 `?subject=${encodedSubject}` +
                 `&body=${encodedBody}`;
-
-            const gmailUrl =
-                `https://mail.google.com/mail/?view=cm&fs=1` +
-                `&to=${encodeURIComponent(recipient)}` +
-                `&su=${encodedSubject}` +
-                `&body=${encodedBody}`;
-
-            fallbackEmailLink.href = mailtoUrl;
-
-            // Open Gmail in a new tab
-            window.open(gmailUrl, "_blank");
+            
+            // Open mail in a new tab
+            window.open(mailtoUrl, "_blank");
         });
     </script>
 </body>
